@@ -1,0 +1,27 @@
+id,category,answerable,top_score,top_page,first_gold_rank,reciprocal_rank,hit@1,fact_coverage@1,all_facts@1,hit@3,fact_coverage@3,all_facts@3,hit@5,fact_coverage@5,all_facts@5,hit@6,fact_coverage@6,all_facts@6
+Q01,Revenue and profitability,True,0.7466025352478027,330,,0.0,False,0.0,False,False,0.0,False,False,0.5,False,False,0.5,False
+Q02,Financial performance,True,0.7528268098831177,77,1.0,1.0,True,1.0,True,True,1.0,True,True,1.0,True,True,1.0,True
+Q03,Revenue and profitability,True,0.7444883584976196,268,,0.0,False,0.0,False,False,0.0,False,False,0.0,False,False,0.0,False
+Q04,Revenue and profitability,True,0.6983528733253479,77,,0.0,False,0.0,False,False,0.0,False,False,0.0,False,False,0.0,False
+Q05,Financial performance,True,0.7884678840637207,351,,0.0,False,0.0,False,False,0.0,False,False,0.0,False,False,0.0,False
+Q06,Financial statements,True,0.7934179306030273,351,,0.0,False,0.0,False,False,0.0,False,False,0.0,False,False,0.0,False
+Q07,Financial statements,True,0.7840632200241089,310,,0.0,False,1.0,True,False,1.0,True,False,1.0,True,False,1.0,True
+Q08,Financial statements,True,0.7293260097503662,287,1.0,1.0,True,1.0,True,True,1.0,True,True,1.0,True,True,1.0,True
+Q09,Business segments,True,0.6648845076560974,16,2.0,0.5,False,0.0,False,True,1.0,True,True,1.0,True,True,1.0,True
+Q10,Management discussion and commentary,True,0.6866042613983154,77,1.0,1.0,True,1.0,True,True,1.0,True,True,1.0,True,True,1.0,True
+Q11,Business risks,True,0.7280416488647461,27,,0.0,False,0.0,False,False,0.5,False,False,0.5,False,False,0.5,False
+Q12,Business risks,True,0.8041985034942627,135,1.0,1.0,True,1.0,True,True,1.0,True,True,1.0,True,True,1.0,True
+Q13,Risk management,True,0.7699270248413086,109,5.0,0.2,False,0.0,False,False,0.0,False,True,0.0,False,True,0.0,False
+Q14,Risk management,True,0.7957450151443481,131,3.0,0.3333333333333333,False,0.0,False,True,0.5,False,True,0.5,False,True,0.5,False
+Q15,Technology and AI initiatives,True,0.7743715643882751,23,4.0,0.25,False,0.0,False,False,0.0,False,True,0.0,False,True,0.0,False
+Q16,Corporate governance,True,0.7668101191520691,11,,0.0,False,0.0,False,False,0.0,False,False,0.0,False,False,0.0,False
+Q17,Corporate governance,True,0.7470663785934448,100,1.0,1.0,True,1.0,True,True,1.0,True,True,1.0,True,True,1.0,True
+Q18,Sustainability disclosures,True,0.8356025218963623,175,3.0,0.3333333333333333,False,0.5,False,True,0.5,False,True,1.0,True,True,1.0,True
+Q19,Corporate governance,True,0.7306817770004272,276,1.0,1.0,True,0.0,False,True,0.0,False,True,0.5,False,True,0.5,False
+Q20,Financial performance,True,0.7894459366798401,119,2.0,0.5,False,0.0,False,True,1.0,True,True,1.0,True,True,1.0,True
+Q21,Revenue and profitability,True,0.7472614049911499,356,,0.0,False,0.0,False,False,0.0,False,False,1.0,True,False,1.0,True
+U01,Unanswerable,False,0.7148398160934448,77,,,,,,,,,,,,,,
+U02,Unanswerable,False,0.7353380918502808,10,,,,,,,,,,,,,,
+U03,Unanswerable,False,0.733237624168396,244,,,,,,,,,,,,,,
+U04,Unanswerable,False,0.7605826258659363,351,,,,,,,,,,,,,,
+U05,Unanswerable,False,0.585539698600769,193,,,,,,,,,,,,,,

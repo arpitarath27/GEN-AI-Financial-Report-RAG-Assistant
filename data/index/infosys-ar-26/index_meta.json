@@ -1,0 +1,15 @@
+{
+  "pdf_sha256": "602f04ec2abfacbf28ca8ff6e592db51942c620af4c12287d3a717edb6cd078f",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "table_chunk_max_chars": 1800,
+  "doc_id": "infosys-ar-26",
+  "doc_title": "Integrated Annual Report 2025-26",
+  "company": "Infosys Limited",
+  "source_file": "infosys-ar-26.pdf",
+  "n_pdf_pages": 383,
+  "created_utc": "2026-12-14T05:51:17+00:00",
+  "n_chunks": 1677,
+  "dimension": 384
+}

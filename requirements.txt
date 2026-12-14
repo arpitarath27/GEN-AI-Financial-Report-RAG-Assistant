@@ -1,0 +1,22 @@
+# Document processing
+pymupdf>=1.24.3,<3
+
+# Embeddings + vector search + keyword search
+sentence-transformers>=3.0.0,<6
+faiss-cpu>=1.8.0,<2
+rank-bm25>=0.2.2,<0.3
+numpy>=1.26,<3
+
+# App, configuration, utilities
+streamlit>=1.36.0,<2
+python-dotenv>=1.0.0,<2
+pandas>=2.0,<4
+tqdm>=4.66,<5
+
+# LLM providers: only the one set in LLM_PROVIDER is used at run time (default: gemini)
+google-genai>=1.0.0,<3
+anthropic>=0.40.0,<1
+openai>=1.50.0,<3
+
+# Tests
+pytest>=8.0

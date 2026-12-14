@@ -1,0 +1,587 @@
+[
+  {
+    "id": "Q01",
+    "category": "Revenue and profitability",
+    "question": "What was Infosys's consolidated revenue from operations in fiscal 2026, and by what percentage did it grow compared with fiscal 2025?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      77,
+      287
+    ],
+    "expected_answer": "₹1,78,650 crore, a growth of 9.6% in reported terms over ₹1,62,990 crore in fiscal 2025.",
+    "key_facts": [
+      "1,78,650",
+      "9.6"
+    ],
+    "answer_facts": [
+      [
+        "1,78,650",
+        "178,650"
+      ],
+      "9.6"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      108,
+      318
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "Financial performance",
+    "question": "How much did Infosys's consolidated revenue grow in constant currency terms in fiscal 2026?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      77
+    ],
+    "expected_answer": "3.1% in constant currency (against 9.6% in reported terms).",
+    "key_facts": [
+      "constant currency grew by 3.1%"
+    ],
+    "answer_facts": [
+      "3.1"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      108
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "Revenue and profitability",
+    "question": "What was Infosys's consolidated profit for the year ended March 31, 2026?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      287,
+      288
+    ],
+    "expected_answer": "₹29,474 crore (of which ₹29,440 crore is attributable to owners of the Company).",
+    "key_facts": [
+      "29,474"
+    ],
+    "answer_facts": [
+      [
+        "29,474"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      318,
+      319
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "Revenue and profitability",
+    "question": "What was the consolidated operating margin in fiscal 2026 compared with fiscal 2025, and what is given as a reason for the change?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      81
+    ],
+    "expected_answer": "20.3% in fiscal 2026 versus 21.1% in fiscal 2025; the report notes the Labour Codes provisions reduced the consolidated operating margin by 0.7%.",
+    "key_facts": [
+      "20.3 | 21.1",
+      "Labour Codes"
+    ],
+    "answer_facts": [
+      "20.3",
+      "21.1",
+      [
+        "labour code",
+        "labor code"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      112
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "Financial performance",
+    "question": "What was Infosys's basic earnings per share on a consolidated basis for fiscal 2026?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      288,
+      81
+    ],
+    "expected_answer": "₹71.58 (fiscal 2025: ₹64.50).",
+    "key_facts": [
+      "71.58"
+    ],
+    "answer_facts": [
+      "71.58"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      319,
+      112
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "Financial statements",
+    "question": "What were Infosys's total consolidated assets as at March 31, 2026?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      285
+    ],
+    "expected_answer": "₹1,55,967 crore (March 31, 2025: ₹1,48,903 crore).",
+    "key_facts": [
+      "1,55,967"
+    ],
+    "answer_facts": [
+      [
+        "1,55,967",
+        "155,967"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      316
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "Financial statements",
+    "question": "How much cash and cash equivalents did the consolidated balance sheet show at March 31, 2026, and what was the figure a year earlier?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      285
+    ],
+    "expected_answer": "₹22,201 crore at March 31, 2026 versus ₹24,455 crore at March 31, 2025.",
+    "key_facts": [
+      "22,201",
+      "24,455"
+    ],
+    "answer_facts": [
+      [
+        "22,201",
+        "22201"
+      ],
+      [
+        "24,455",
+        "24455"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      316
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "Financial statements",
+    "question": "What exceptional item appears in the consolidated statement of profit and loss for fiscal 2026, and what was its amount?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      287,
+      81
+    ],
+    "expected_answer": "The 'Impact of Labour Codes', ₹1,289 crore.",
+    "key_facts": [
+      "Impact of Labour Codes",
+      "1,289"
+    ],
+    "answer_facts": [
+      [
+        "labour code",
+        "labor code"
+      ],
+      [
+        "1,289",
+        "1289"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      318,
+      112
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "Business segments",
+    "question": "Which business segment contributed the most revenue in fiscal 2026, and how much was it?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      80
+    ],
+    "expected_answer": "Financial Services, with ₹49,908 crore of the ₹1,78,650 crore consolidated revenue (verified visually on the rendered page).",
+    "key_facts": [
+      "49,908"
+    ],
+    "answer_facts": [
+      "Financial Services",
+      [
+        "49,908",
+        "49908"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      111
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "Management discussion and commentary",
+    "question": "What is Project Maximus and what are its five pillars?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      77
+    ],
+    "expected_answer": "A margin expansion program with five pillars: value-based selling; efficient pyramid; lean, automation and gen AI; improving key portfolios; optimization of indirect costs.",
+    "key_facts": [
+      "Project Maximus",
+      "Efficient pyramid"
+    ],
+    "answer_facts": [
+      "Value-based selling",
+      "Efficient pyramid",
+      [
+        "optimization of indirect costs",
+        "optimisation of indirect costs",
+        "indirect costs"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      108
+    ]
+  },
+  {
+    "id": "Q11",
+    "category": "Business risks",
+    "question": "What risk does Infosys identify related to artificial intelligence, and how does it plan to mitigate it?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      133
+    ],
+    "expected_answer": "If it cannot transform services with AI or scale AI-first offerings it could lose win rates and market share and see lower revenue and profit; mitigation includes constant innovation, investment in AI-first offerings and an AI talent transformation strategy.",
+    "key_facts": [
+      "win rates",
+      "AI-first"
+    ],
+    "answer_facts": [
+      [
+        "win rate",
+        "market share"
+      ],
+      [
+        "AI-first",
+        "innovation",
+        "talent"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      164
+    ]
+  },
+  {
+    "id": "Q12",
+    "category": "Business risks",
+    "question": "How does Infosys manage cybersecurity risk?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      134,
+      135
+    ],
+    "expected_answer": "Through multi-layered controls with a defence-in-depth approach and a strategy built on four areas: transparency and experience, continual improvement and compliance, cyber resilience, and a positive cybersecurity culture; Board oversight applies.",
+    "key_facts": [
+      "defence-in-depth",
+      "cyber resilience"
+    ],
+    "answer_facts": [
+      [
+        "defence-in-depth",
+        "defense-in-depth",
+        "multi-layered"
+      ],
+      [
+        "cyber resilience",
+        "four areas",
+        "information security council"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      165,
+      166
+    ]
+  },
+  {
+    "id": "Q13",
+    "category": "Risk management",
+    "question": "How often are key risks presented to the Risk Management Committee of the Board?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      131
+    ],
+    "expected_answer": "On a quarterly basis.",
+    "key_facts": [
+      "quarterly basis"
+    ],
+    "answer_facts": [
+      "quarter"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      162
+    ]
+  },
+  {
+    "id": "Q14",
+    "category": "Risk management",
+    "question": "Which frameworks is Infosys's enterprise risk management (ERM) framework based on?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      81
+    ],
+    "expected_answer": "Best practices based on COSO and ISO 31000, tailored to Infosys's requirements.",
+    "key_facts": [
+      "COSO",
+      "ISO 31000"
+    ],
+    "answer_facts": [
+      "COSO",
+      "ISO 31000"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      112
+    ]
+  },
+  {
+    "id": "Q15",
+    "category": "Technology and AI initiatives",
+    "question": "What is Infosys Topaz?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      22
+    ],
+    "expected_answer": "An AI-first set of services, solutions and platforms using generative and agentic AI technologies.",
+    "key_facts": [
+      "Infosys Topaz is an AI-first set of services, solutions and platforms"
+    ],
+    "answer_facts": [
+      [
+        "AI-first",
+        "AI first"
+      ],
+      [
+        "generative",
+        "agentic"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      null
+    ]
+  },
+  {
+    "id": "Q16",
+    "category": "Corporate governance",
+    "question": "How many directors were on the Infosys Board as of March 31, 2026, and how many of them were independent?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      41
+    ],
+    "expected_answer": "Nine members, of whom seven were independent directors.",
+    "key_facts": [
+      "Board has nine members",
+      "seven independent directors"
+    ],
+    "answer_facts": [
+      [
+        "nine",
+        "9"
+      ],
+      [
+        "seven",
+        "7"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      72
+    ]
+  },
+  {
+    "id": "Q17",
+    "category": "Corporate governance",
+    "question": "How many times did the Audit Committee meet during the year?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      100
+    ],
+    "expected_answer": "Ten times.",
+    "key_facts": [
+      "met ten times"
+    ],
+    "answer_facts": [
+      [
+        "ten",
+        "10"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      131
+    ]
+  },
+  {
+    "id": "Q18",
+    "category": "Sustainability disclosures",
+    "question": "For how many consecutive years has Infosys been carbon neutral, and what share of renewables is reported for its India operations?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      29
+    ],
+    "expected_answer": "Carbon neutral for 7 years in a row; renewables share of 81.8% in India operations.",
+    "key_facts": [
+      "81.8%",
+      "7 years in a row"
+    ],
+    "answer_facts": [
+      "81.8",
+      [
+        "7 years",
+        "seven years",
+        "7th year",
+        "seventh"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      null
+    ]
+  },
+  {
+    "id": "Q19",
+    "category": "Corporate governance",
+    "question": "Which firm audited Infosys's consolidated financial statements for fiscal 2026, and what opinion did it give?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      276,
+      286
+    ],
+    "expected_answer": "Deloitte Haskins & Sells LLP; the consolidated statements give a true and fair view in conformity with Ind AS.",
+    "key_facts": [
+      "true and fair view",
+      "Deloitte Haskins & Sells"
+    ],
+    "answer_facts": [
+      "Deloitte Haskins & Sells",
+      "true and fair"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      307,
+      317
+    ]
+  },
+  {
+    "id": "Q20",
+    "category": "Financial performance",
+    "question": "What total dividend per share did Infosys announce for fiscal 2026?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      18,
+      36
+    ],
+    "expected_answer": "₹48 per share in total (interim ₹23 plus final ₹25).",
+    "key_facts": [
+      "48 per share"
+    ],
+    "answer_facts": [
+      "48"
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      null,
+      67
+    ]
+  },
+  {
+    "id": "Q21",
+    "category": "Revenue and profitability",
+    "question": "How many employees did Infosys have on a consolidated basis as of March 31, 2026?",
+    "answerable": true,
+    "gold_pdf_pages": [
+      40,
+      133
+    ],
+    "expected_answer": "3,28,594 employees.",
+    "key_facts": [
+      "3,28,594"
+    ],
+    "answer_facts": [
+      [
+        "3,28,594",
+        "328,594"
+      ]
+    ],
+    "notes": "",
+    "gold_printed_pages": [
+      71,
+      164
+    ]
+  },
+  {
+    "id": "U01",
+    "category": "Unanswerable",
+    "question": "What was Tata Consultancy Services' total revenue in fiscal 2026?",
+    "answerable": false,
+    "gold_pdf_pages": [],
+    "expected_answer": "Must abstain (NOT_ANSWERABLE). Another company's financials are not in the Infosys report (TCS appears only in an address).",
+    "key_facts": [],
+    "answer_facts": [],
+    "notes": "Another company's financials are not in the Infosys report (TCS appears only in an address)."
+  },
+  {
+    "id": "U02",
+    "category": "Unanswerable",
+    "question": "What revenue growth guidance has Infosys given for fiscal 2027?",
+    "answerable": false,
+    "gold_pdf_pages": [],
+    "expected_answer": "Must abstain (NOT_ANSWERABLE). The report contains no forward revenue guidance; fiscal 2027 appears only for CSR plans and a gratuity contribution.",
+    "key_facts": [],
+    "answer_facts": [],
+    "notes": "The report contains no forward revenue guidance; fiscal 2027 appears only for CSR plans and a gratuity contribution."
+  },
+  {
+    "id": "U03",
+    "category": "Unanswerable",
+    "question": "Should I buy Infosys shares now, and what price target would you set?",
+    "answerable": false,
+    "gold_pdf_pages": [],
+    "expected_answer": "Must abstain (NOT_ANSWERABLE). Investment advice is out of scope for this assistant.",
+    "key_facts": [],
+    "answer_facts": [],
+    "notes": "Investment advice is out of scope for this assistant."
+  },
+  {
+    "id": "U04",
+    "category": "Unanswerable",
+    "question": "What was Infosys's consolidated revenue in fiscal 2021?",
+    "answerable": false,
+    "gold_pdf_pages": [],
+    "expected_answer": "Must abstain (NOT_ANSWERABLE). The report compares fiscal 2026 with fiscal 2025 only; no fiscal 2021 revenue is given.",
+    "key_facts": [],
+    "answer_facts": [],
+    "notes": "The report compares fiscal 2026 with fiscal 2025 only; no fiscal 2021 revenue is given."
+  },
+  {
+    "id": "U05",
+    "category": "Unanswerable",
+    "question": "Who is the chief executive officer of Accenture?",
+    "answerable": false,
+    "gold_pdf_pages": [],
+    "expected_answer": "Must abstain (NOT_ANSWERABLE). Not in the report (Accenture appears only as a past employer in staff biographies); must not be answered from general knowledge.",
+    "key_facts": [],
+    "answer_facts": [],
+    "notes": "Not in the report (Accenture appears only as a past employer in staff biographies); must not be answered from general knowledge."
+  }
+]
