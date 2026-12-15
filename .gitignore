@@ -1,0 +1,22 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+*.key
+
+# Generated index (rebuilt automatically; remove these lines to commit it)
+data/index/
+
+# Raw evaluation run files that may contain long passages
+results/**/*.jsonl
+
+# Python / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Notebook / OS noise
+.ipynb_checkpoints/
+.DS_Store
